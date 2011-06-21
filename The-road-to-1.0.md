@@ -26,7 +26,6 @@ Help wth the Windows port would be very welcome.
 * Translations
 * Add SparkleShare to the Services menu to check out history of files and copy URLs
 * Find a way to add SparkleShare to the Finder bookmarks. Code is there, but blocks on NSMutableArray/Dictionary support in MonoMac.
-* Have little numbered badges indicating changes in the status item menu
 
 ## Linux UI
 * Integrate into GNOME Shell and **DONE** Unity
