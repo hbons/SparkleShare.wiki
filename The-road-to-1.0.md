@@ -1,9 +1,19 @@
-### Backend
+## Backend
 * **DONE** Allow different backends
 * Allow plugins for various hosting services
 * Support a new backend that focuses more on space efficiency instead of history (SFTP/Unison/rsync/git-annex to be decided)
 * Have a more robust notification system. Possibly using XMPP (possibly http://www.zeromq.org/intro:read-the-manual) or Telepathy. Experimentation with 0mq and tcp is going on here: https://github.com/alexhudson/SparkleShare-Server-RnD
 
+## Windows support
+There's a branch that compiles and runs on Windows: 
+However, it requires msysgit and openssh to be manually installed. SparkleShare's backend should already work with very little adjustments. There are a couple of things that need to be done before we can roll out a beta version for Windows:
+
+* Think about how SparkleShare would integrate on Windows. Taskbar, tray?
+* Gradually port the UI parts to using Windows Forms/WPF instead of GTK. (The Mac and Linux UI code can be used as a template, so only the widgets need to be replaced with the native versions). Integrate with Windows 7 well.
+* Bundle msysgit and openssh
+* Create a user friendly installer.
+
+Help wth the Windows port would be very welcome.
 
 ## Common UI
 * **DONE** Aggregate all logs into one window with the ability to filter. Different colours for every folder event.
