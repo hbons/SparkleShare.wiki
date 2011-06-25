@@ -18,7 +18,7 @@ Help wth the Windows port would be very welcome.
 ## Common UI
 * **DONE** Aggregate all logs into one window with the ability to filter. Different colours for every folder event.
 * Load new entries whilst scrolling through the log.
-* Integrated messaging system like http://frenzyapp.com/
+* **DONE** Integrated messaging system like http://frenzyapp.com/
 * Emblems on files in the file manager to indicate sync status.
 
 ## Mac UI
