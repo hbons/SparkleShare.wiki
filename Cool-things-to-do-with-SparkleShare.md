@@ -4,4 +4,10 @@ My BT client at home (linux multi media server) monitors a SparkleShare folder f
 
 ## Gource
 In case you like usage-animations - gource offers a nice way to generate videos showing changes of git-repositories.
-More: http://code.google.com/p/gource/ 
+
+**Howto**
+* Install gource
+* In Terminal jump to a git folder
+* Enter 'gource' 
+
+More: http://code.google.com/p/gource/
