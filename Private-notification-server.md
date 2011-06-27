@@ -29,7 +29,7 @@ Ideally, we'd also like a one-size-fits-all solution: although it would be possi
 
 Options marked with [T] rely on TCP sockets on ports that may not be open, particularly in a corporate context.
 
-C# XMPP Libraries:
+###C# XMPP Libraries:
 * agsXMPP SDK: http://www.ag-software.de/agsxmpp-sdk/
 * jabber-net: http://code.google.com/p/jabber-net/
 * MatriX XMPP SDK: http://www.ag-software.de/matrix-xmpp-sdk/
