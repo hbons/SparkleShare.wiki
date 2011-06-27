@@ -25,8 +25,15 @@ Ideally, we'd also like a one-size-fits-all solution: although it would be possi
 * IRC. Complex to admin security-wise. [T]
 * UDP punching. Firewall issues well-known, STUN method widely reliable. Would need custom server, but would be nice and simple.
 * WebDAV Maybe not ideal (pull), but querying information about modification date should suffice and HTTP on port 80 should not pose a problem for firewalls.
+* PubSubHubbub, web-hook based atom/RSS feeds: http://code.google.com/p/pubsubhubbub/
 
 Options marked with [T] rely on TCP sockets on ports that may not be open, particularly in a corporate context.
+
+C# XMPP Libraries:
+* agsXMPP SDK: http://www.ag-software.de/agsxmpp-sdk/
+* jabber-net: http://code.google.com/p/jabber-net/
+* MatriX XMPP SDK: http://www.ag-software.de/matrix-xmpp-sdk/
+* SoapBox SDK Studio®: http://www.coversant.net/product/studio-overview.aspx
 
 ## Protocol
 
