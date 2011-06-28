@@ -90,6 +90,9 @@ $ ssh-keygen
 ```shell
 $ scp .ssh/id_rsa.pub USERNAME@SERVER:YOURNAMEHERE_rsa.pub
 ```
+_if you get a connection refused error, make sure SSH is enabled on the server (System Preferences -> Sharing -> Remote Login)_
+
+
 and then on the server to add the new key to the list of authorized keys
 ```shell
 $ cat YOURNAMEHERE_rsa.pub >> .ssh/authorized_keys
