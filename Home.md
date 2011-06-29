@@ -5,6 +5,7 @@ Welcome to the SparkleShare wiki!
 * [[Private notification server]]
 * [[Encrypting your files before transfer]]
 * [[User icons]]
+* [[Using Gitolite repositories]]
 
 # Development
 * [[The Road to 1.0]]
