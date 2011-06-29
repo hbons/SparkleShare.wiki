@@ -4,7 +4,7 @@ Gitolite supports several different syntaxes for the address of a repository. Ho
 
     Server type: My own server
     Address: gituser@server
-    Folder name: gitrepo or gitrepo.git (either should work)
+    Folder name: gitrepo or gitrepo.git (either should work) where gitrepo is the name of your Git repository.
 
 No slashes or colons are required anywhere. Even though your git repo is probably in a subdirectory ie has a path such as ~/repositories/mygitrepo.git you should not enter any part of the actual server path into Sparkleshare.
 
