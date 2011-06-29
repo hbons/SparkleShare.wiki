@@ -2,9 +2,9 @@ Gitolite (https://github.com/sitaramc/gitolite) is a popular system for managing
 
 Gitolite supports several different syntaxes for the address of a repository. However, when entering the address for a Gitolite repository as a new remote folder into Sparkleshare, it appears that the following specific syntax is required:
 
-Server type: My own server
-Address: gituser@server
-Folder name: gitrepo or gitrepo.git (either should work)
+    Server type: My own server
+    Address: gituser@server
+    Folder name: gitrepo or gitrepo.git (either should work)
 
 No slashes or colons are required anywhere. Even though your git repo is probably in a subdirectory ie has a path such as ~/repositories/mygitrepo.git you should not enter any part of the actual server path into Sparkleshare.
 
