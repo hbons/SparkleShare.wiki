@@ -18,8 +18,8 @@ echo your_password > .git/password
 Set up a filter for git to pass files through by adding the following lines to ~/SparkleShare/secrets/.git/config:
 ```shell
 [filter "crypto"]
-	smudge = gpg -q --batch --no-tty --passphrase `cat .git/password` --no-mdc-warning
-	clean  = gpg -q --batch --no-tty --passphrase `cat .git/password` -c
+	smudge = gpg -q --batch --no-tty --passphrase-file ".git/password" --no-mdc-warning
+	clean  = gpg -q --batch --no-tty --passphrase-file ".git/password" -c
 ```
 
 Tell git to run all files through the filter:
