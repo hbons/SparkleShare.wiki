@@ -17,3 +17,6 @@ Welcome to the SparkleShare wiki!
 
 # Distraction
 * [[Cool things to do with SparkleShare]]
+
+# Others languages
+* [[French]] [Installation et configuration de SparkleShare sous Debian](http://blog.nicolargo.com/2011/07/sparkleshare-enfin-une-vraie-alternative-libre-a-dropbox.html)
