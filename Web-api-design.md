@@ -1,3 +1,5 @@
+_The is currently an implementation of an api based on Dropbox at https://github.com/hbons/SparkleShare-Dashboard_
+
 This page is a draft of what the standard SparkleShare Web API would look like. The API can
 be used to make web and mobile interfaces to browse the remote folder.
 
