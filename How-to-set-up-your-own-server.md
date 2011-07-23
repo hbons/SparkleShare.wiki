@@ -118,4 +118,5 @@ Existing tutorials
 * [[http://www.hackido.com/2010/01/installing-git-on-server-ubuntu-or.html]]
 * [[http://www.webupd8.org/2011/03/set-up-sparkleshare-with-your-own.html]]
 * [[http://is101507.students.fhstp.ac.at/?p=33]]
-* German Tutorial: [[http://www.thelightmaker.de/knowledge_base/software/sparkleshare]]
+* German tutorial [[http://www.thelightmaker.de/knowledge_base/software/sparkleshare]]
+* French tutorial [Installation et configuration de SparkleShare sous Debian](http://blog.nicolargo.com/2011/07/sparkleshare-enfin-une-vraie-alternative-libre-a-dropbox.html)
