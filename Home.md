@@ -12,7 +12,6 @@ Welcome to the SparkleShare wiki!
 * [[Notification System Changes]]
 * [[Web API design]]
 * [[Mercurial backend]]
-* [[Abstract Backend API design]]
 * [[Merge Conflict Workflow]]
 
 # Distraction
