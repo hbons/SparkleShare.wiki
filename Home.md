@@ -2,6 +2,8 @@ Welcome to the SparkleShare wiki!
 
 # Deployment
 * [[How to set up your own server]]
+* [[Configuration options]]
+* [[How to set up your own server]]
 * [[Private notification server]]
 * [[Encrypting your files before transfer]]
 * [[User icons]]
