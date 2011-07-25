@@ -1,4 +1,4 @@
-The options marked in bold are optional, the rest is mandatory.
+There are a few default configuration options you can override by putting them in the config.xml found in .config/sparkleshare/. They are "folders_path"; the locations of the folders you want to sync, "notifications; whether you want notification bubbles to pop up (this can also be toggled in the status icon menu, important notifications will still pop up) and "announcements_url" to specify your own announcements server to announce new changes to clients so they can sync instantly (by default a public anonymous server will be used).
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -20,6 +20,5 @@ The options marked in bold are optional, the rest is mandatory.
     <backend>Git</backend>
     <announcements_url>irc://your-irc-server:1234</announcements_url> // Optional
   </folder>
-  <folder>
 </sparkleshare>
 ```
