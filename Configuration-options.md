@@ -1,5 +1,6 @@
 The options marked in bold are optional, the rest is mandatory.
 
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
   <user>
@@ -21,3 +22,4 @@ The options marked in bold are optional, the rest is mandatory.
   </folder>
   <folder>
 </sparkleshare>
+```
