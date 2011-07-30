@@ -12,6 +12,7 @@ Welcome to the SparkleShare wiki!
 # Development
 * [[The Road to 1.0]]
 * [[Notification System Changes]]
+* [[Custom backend design]]
 * [[Web API design]]
 * [[Mercurial backend]]
 * [[Merge Conflict Workflow]]
