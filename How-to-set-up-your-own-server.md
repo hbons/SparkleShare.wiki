@@ -114,6 +114,7 @@ Existing tutorials
 
 * [[http://velt.de/blog/sven/sparkleshare-and-your-own-git-server/]]
 * [[http://www.moosechips.com/2011/02/sparkleshare-testing-ubuntu/]]
+* SparkleShare server on FreeBSD [[http://blog.henco.is/post/7394882195/setting-up-a-freebsd-server-for-sparkleshare]]
 * [[http://smyck.net/2011/02/13/how-to-setup-sparkleshare-beta2-for-mac-on-your-own-server/]]
 * [[http://www.hackido.com/2010/01/installing-git-on-server-ubuntu-or.html]]
 * [[http://www.webupd8.org/2011/03/set-up-sparkleshare-with-your-own.html]]
