@@ -1,3 +1,5 @@
+Check out http://www.github.com/hbons/Rainbows for the current state.
+
 Required features:
 
 - Upload
