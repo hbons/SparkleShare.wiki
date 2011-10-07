@@ -1,4 +1,25 @@
-Welcome to the SparkleShare wiki!
+Overview of SparkleShare projects:
+
+**SparkleShare**
+The Linux, Mac and Windows desktop clients
+http://www.github.com/hbons/SparkleShare
+
+**SparkleShare-Dashboard**
+A server application that allows you host your own projects
+http://www.github.com/hbons/SparkleShare-Dashboard
+
+**SparkleShare-Android**
+Allows you to browse your SparkleShare-Dashboard hosted files from your Android phone
+http://www.github.com/NewProggie/SparkleShare-Android
+
+**SparkleShare-Design-Corner**
+Repository that keeps experiments, design mockups and wireframes.
+http://www.github.com/hbons/SparkleShare-Design-Corner
+
+
+
+
+
 
 # Deployment
 * [[Configuration options]]
