@@ -1,7 +1,7 @@
 ## Backend
 * **DONE** Allow different backends
 * **DONE (using plain TCP and an occasional poll)** Have a more robust notification system. Possibly using XMPP (possibly http://www.zeromq.org/intro:read-the-manual) or Telepathy. Experimentation with 0mq and tcp is going on here: https://github.com/alexhudson/SparkleShare-Server-RnD
-**DONE** Allow plugins for various hosting services
+* **DONE** Allow plugins for various hosting services
 * Support a new backend that focuses more on space efficiency instead of history (SFTP/Unison/rsync/git-annex to be decided)
 
 
