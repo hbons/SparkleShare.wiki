@@ -34,7 +34,6 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 * [[Notification System Changes]]
 * [[Custom backend design]]
 * [[Web API design]]
-* [[Mercurial backend]]
 * [[Merge Conflict Workflow]]
 
 # Distraction
