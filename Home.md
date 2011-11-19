@@ -16,11 +16,6 @@ http://www.github.com/NewProggie/SparkleShare-Android
 Repository that keeps experiments, design mockups and wireframes.
 http://www.github.com/hbons/SparkleShare-Design-Corner
 
-
-
-
-
-
 # Deployment
 * [[Configuration options]]
 * [[How to set up your own server]]
@@ -32,8 +27,3 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 # Development
 * [[The Road to 1.0]]
 * [[Web API design]]
-* [[Merge Conflict Workflow]]
-
-# Distraction
-* [[Cool things to do with SparkleShare]]
-
