@@ -7,6 +7,7 @@ SparkleShare uses a small script that handles update notifications between clien
 Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run on your own server and edit the SparkleShare configuration to point to it: 
 ```
 <folder>
+   ...other stuff...
   <announcements_url>tcp://your-server:1234</announcements_url>
 </folder>
 ```
