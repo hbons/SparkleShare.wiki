@@ -31,8 +31,6 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 
 # Development
 * [[The Road to 1.0]]
-* [[Notification System Changes]]
-* [[Custom backend design]]
 * [[Web API design]]
 * [[Merge Conflict Workflow]]
 
