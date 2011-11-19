@@ -4,10 +4,13 @@ SparkleShare uses a small script that handles update notifications between clien
 
 # Running your own
 
-Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run on your own server and edit the SparkleShare configuration to point to it: 
+Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/hbons/fanout.node.js on your own server and edit the SparkleShare configuration to point to it: 
 ```
 <folder>
    ...other stuff...
   <announcements_url>tcp://your-server:1234</announcements_url>
 </folder>
 ```
+
+# Git hook
+There's a git hook that allows you to do manual pushes to the repo, and the SparkleShare clients will still pick it up: https://github.com/hbons/SparkleShare/blob/master/data/git-hooks/post-update
