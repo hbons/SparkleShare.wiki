@@ -23,6 +23,7 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 * [[Encrypting your files before transfer]]
 * [[User icons]]
 * [[Using Gitolite repositories]]
+* [[Using repositories as media libraries]]
 
 # Development
 * [[The Road to 1.0]]
