@@ -6,6 +6,4 @@ The answer I found is git-fs, which allows you to mount a git repository as a re
 
 https://github.com/g2p/git-fs
 
-I'm running it on a debian unstable system, and it seems to be working just fine to serve up MP3s via Subsonic.
-
-http://www.subsonic.org/pages/index.jsp
+I'm running it on a debian unstable system, and it seems to be working just fine to serve up MP3s via Subsonic (http://www.subsonic.org/pages/index.jsp). Check out the closed issues in case you run into an error when you attempt to mount.
