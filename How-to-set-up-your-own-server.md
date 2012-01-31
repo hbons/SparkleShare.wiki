@@ -51,27 +51,14 @@ If the ssh server is not listening on port 22 add the following lines to ```~/.s
     Host example.com
          Port 1234
 ```
-# Under Solaris 11 Express
+# Under Solaris 11
 ## On the server
 Let's assume you're logged in here as USERNAME and the address for this server is SERVER
 
 ```shell
-    $ sudo pkg install service/network/ssh
+    $ sudo pkg install service/network/ssh developer/versioning/git
 ```
-The Solaris 11 git package is very old and doesn't appear to work with sparkleshare so we have to compile from source. Go to [[http://git-scm.com/]] and download the latest stable source code, as of 04/20/2011 this is 1.7.5.2.
 
-```shell
-    $ wget http://kernel.org/pub/software/scm/git/git-1.7.5.2.tar.bz2
-    $ tar xvjf git*
-    $ cd git*
-```
-For some reason Solaris doesn't have install in the place the git makefile points to so edit the make file to replace /usr/usb/install with /usr/sbin/install (make sure this is where install is on your system).
-
-```shell
-    $ nano Makefile #perform edits
-    $ make prefix=/usr all doc info
-    $ sudo make prefix=/usr install install-doc install-html install-info
-```
 now make the repository
 
 ```shell
