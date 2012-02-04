@@ -18,3 +18,16 @@ Now I am concentrating how Git backend works.
 List of files to be written to .gitignore resides in `SparkleFetcherBase.cs`
 ### .gitattributes
 Writes list of files that should not be compressed. `SparkleFetcherGit.cs`
+
+## Commit and push
+When files are created/modified/deleted, this commit message is created:
+\<action1\> \<file1\>
+\<action2\> \<file2\>
+
+\<action\>:
+
+- **+** for creation
+- **/** for modification
+- **-** for deletion
+
+And `git push origin master`.
