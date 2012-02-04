@@ -20,11 +20,16 @@ List of files to be written to .gitignore resides in `SparkleFetcherBase.cs`
 Writes list of files that should not be compressed. `SparkleFetcherGit.cs`
 
 ## Commit and push
-When files are created/modified/deleted, this commit message is created:
-\<action1\> \<file1\>
-\<action2\> \<file2\>
+When files are created/modified/deleted, this kind of commit is created:
 
-\<action\>:
+    commit 48b62a20439aacc71ee14f7d405345a5d6fb445d
+    Author: name <e@mail.yes>
+    Date:   2012-02-04 14:46:52 +0000
+
+    \<action1\> \<file1\>
+    \<action2\> \<file2\>
+
+Where \<action\> is one of:
 
 - **+** for creation
 - **/** for modification
