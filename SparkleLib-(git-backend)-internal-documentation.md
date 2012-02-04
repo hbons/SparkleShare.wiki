@@ -26,8 +26,8 @@ When files are created/modified/deleted, this kind of commit is created:
     Author: name <e@mail.yes>
     Date:   2012-02-04 14:46:52 +0000
 
-    \<action1\> \<file1\>
-    \<action2\> \<file2\>
+    <action1> <file1>
+    <action2> <file2>
 
 Where \<action\> is one of:
 
