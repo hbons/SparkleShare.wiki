@@ -1,8 +1,6 @@
 # Overview
 
 ## SparkleRepoBase
-
-## SparkleFetcherBase
 ```C#
 // Constructors
 public SparkleRepoGit (string path);
@@ -20,4 +18,18 @@ public abstract bool HasRemoteChanges { get; }
 public abstract bool HasLocalChanges { get; }
 public abstract double Size { get; }
 public abstract double HistorySize { get; }
+```
+
+## SparkleFetcherBase
+```C#
+// Constructors
+public SparkleFetcherBase (string server, string remote_folder, string target_folder);
+
+// Methods
+public abstract bool Fetch ();
+public abstract void Stop ();
+protected void OnProgressChanged (double percentage);
+
+// Properties
+public abstract string [] Warnings { get; }
 ```
