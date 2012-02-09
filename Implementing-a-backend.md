@@ -6,8 +6,8 @@ By default, SparkleShare uses Git to store and sync files. However, you can impl
 
 There are two classes that need implementing to get a working backend:
 
-* SparkleFetcherBase: takes care of the initial fetching of a remote repository;
-* SparkleRepoBase: implements the syncing algorithm to keep up the client to date with the remote repository.
+1. SparkleFetcherBase: takes care of the initial fetching of a remote repository;
+2. SparkleRepoBase: implements the syncing algorithm to keep up the client to date with the remote repository.
 
 ### SparkleRepoBase
 ```C#
