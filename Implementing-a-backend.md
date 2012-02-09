@@ -47,7 +47,7 @@ public abstract string [] Warnings { get; }
 
 ## Getting started
 
-Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want like the default backend <tt>Git/</tt>. Just make sure the files are added to the <tt>Makefile.am</tt> file for compilation.
+Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want (like the default backend <tt>Git/</tt>). Just make sure the files are added to the <tt>Makefile.am</tt> file for compilation.
 
 It's important that your files and classes are named properly. For example: if your backend is called <tt>hg</tt>, then name your extended classes <tt>SparkleRepoHg</tt> and <tt>SparkleFetcherHg</tt>.
 
