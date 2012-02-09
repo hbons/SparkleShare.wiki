@@ -51,9 +51,6 @@ protected void OnProgressChanged (double percentage);
 public abstract string [] Warnings { get; }
 ```
 
-## Notes
-All implemented members need to be blocking/synchronous.
-
 ## Explanation of Class Members
 
 ### SparkleRepoBase
@@ -150,6 +147,9 @@ protected void OnProgressChanged (double progress_percentage);
 public string [] Warnings;
 // If there's anything the user needs to be aware of, add it to this array
 ```
+
+## Notes
+All implemented members need to be blocking/synchronous.
 
 ## Testing
 You can specify a backend type to use by appending it's name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
