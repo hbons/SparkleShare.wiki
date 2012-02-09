@@ -62,7 +62,8 @@ You can specify a backend type to use by appending it's name to the <tt>Remote P
 
 ## Explanation of Class Members
 
-1. SparkleRepoBase
+### SparkleRepoBase
+#### Methods
 
 ```C#
 public abstract bool SyncUp ();
@@ -70,6 +71,34 @@ public abstract bool SyncUp ();
 // Returns <tt>true</tt> on success, <tt>false</tt> on failure
 // Git example: <tt>git add -A</tt>, <tt>git commit</tt> and <tt>git push</tt>
 ```
+
+```C#
+public abstract bool SyncDown ();
+// Gets changes from the remote repository
+// Returns <tt>true</tt> on success, <tt>false</tt> on failure
+// Git example: <tt>git fetch</tt>, <tt>git rebase</tt> and resolve any conflicts
+```
+
+```C#
+public abstract bool SyncUp ();
+// Sends changes to the remote repository
+// Returns <tt>true</tt> on success, <tt>false</tt> on failure
+// Git example: <tt>git add -A</tt>, <tt>git commit</tt> and <tt>git push</tt>
+```
+
+```C#
+List<SparkleChangeSet> GetChangeSets (int count)
+// Returns a list of SparkleChangeSet objects describing the history of the project, limited by a count.
+// Return null if your backend doesn't keep track of history
+// Git example: parses <tt>git log</tt>
+```
+
+```C#
+protected void OnProgressChanged (double progress_percentage, string progress_speed);
+// Call this method from SyncUp () and SyncDown () when the syncing progresses
+// This gives the frontend information about the progress. Optional.
+```
+
 
 2. SparkleFetcherBase
   * sdfsdfsd
