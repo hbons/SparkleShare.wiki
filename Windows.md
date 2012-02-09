@@ -1,5 +1,3 @@
-## Windows support
-	 	
 There's a branch that compiles and runs on Windows: https://github.com/wimh/SparkleShare/tree/windows . 
 	 	
 However, it requires msysgit and openssh to be manually installed (install howto : https://github.com/wimh/SparkleShare/wiki ). SparkleShare's backend should already work with very little adjustments. There are a couple of things that need to be done before we can roll out a beta version for Windows:
