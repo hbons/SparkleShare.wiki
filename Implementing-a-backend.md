@@ -6,8 +6,8 @@ By default, SparkleShare uses Git to store and sync files. However, you can impl
 
 There are two abstract classes that need extending to get a working backend:
 
-* <tt>SparkleFetcherBase</tt> takes care of the initial fetching and of a remote repository,
-* <tt>SparkleRepoBase</tt> implements the syncing algorithm to keep up to date with the remote repository and handles notifications to/from other clients.
+* <tt>SparkleFetcherBase</tt> takes care of the initial fetching of a remote repository,
+* <tt>SparkleRepoBase</tt> implements the syncing algorithm to keep up to date with the remote repository and handles notifications between clients.
 
 Here's an overview of all the members that need an implementation:
 
