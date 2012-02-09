@@ -26,6 +26,6 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 * [[Using repositories as media libraries]]
 
 # Development
-* [[Implement a backend]]
+* [[Implementing a backend]]
 * [[The Road to 1.0]]
 * [[Web API design]]
