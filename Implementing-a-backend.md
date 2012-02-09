@@ -75,15 +75,15 @@ public abstract bool SyncDown ();
 
 ```C#
 List<SparkleChangeSet> GetChangeSets (int count);
-// Returns a list of SparkleChangeSet objects describing the history of the project, limited by a count.
-// Return null if your backend doesn't keep track of history
+// Returns a list of SparkleChangeSet objects describing the history of the project, limited by a count
+// Optional. Return null if your backend doesn't keep track of history
 // Git example: parses "git log"
 ```
 
 ```C#
 protected void OnProgressChanged (double progress_percentage, string progress_speed);
 // Call this method from SyncUp () and SyncDown () when the syncing progresses
-// This gives the frontend information about the progress. Optional.
+// This gives the frontend information about the progress. Optional
 ```
 
 #### Properties
@@ -91,12 +91,12 @@ protected void OnProgressChanged (double progress_percentage, string progress_sp
 public abstract string Identifier { get; }
 // A reasonably unique name/number/hash for a project. This identifier must be the same on every client
 // Return null if your backend doesn't keep track of history
-// Git example: uses the first commit hash of the repository.
+// Git example: uses the first commit hash of the repository
 ```
 
 ```C#
 public abstract string CurrentRevision { get; }
-// A string representing the current revision of the project tree.
+// A string representing the current revision of the project tree
 // Git example: the hash of the last commit
 ```
 
@@ -114,12 +114,12 @@ public abstract bool HasLocalChanges { get; }
 
 ```C#
 public abstract double Size { get; }
-// The size of the current revision of the project in bytes.
+// The size of the current revision of the project in bytes
 ```
 
 ```C#
 public abstract double HistorySize { get; }
-// The size of the history of the project in bytes.
+// The size of the history of the project in bytes
 // Git example: the size of the ".git" directory
 ```
 
@@ -140,8 +140,8 @@ public abstract void Stop ();
 
 ```C#
 protected void OnProgressChanged (double progress_percentage);
-// Call this method from SyncUp () and SyncDown () when the syncing progresses
-// This gives the frontend information about the progress. Optional.
+// Call this method from Fetch () when the syncing progresses
+// This gives the frontend information about the progress. Optional
 ```
 
 #### Properties
@@ -156,3 +156,5 @@ You can specify a backend type to use by appending it's name to the <tt>Remote P
 
 * <tt>/home/project.git</tt> uses the classes <tt>SparkleRepoGit</tt>, <tt>SparkleFetcherGit</tt> as its backend
 * <tt>/home/project.hg</tt> uses the classes <tt>SparkleRepoHg</tt>, <tt>SparkleFetcherHg</tt> as its backend
+
+Click <tt>Add</tt> and if you did everything well, your repo should now be sparkling away! :)
