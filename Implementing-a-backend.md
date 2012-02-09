@@ -48,7 +48,7 @@ public abstract void Stop ();
 protected void OnProgressChanged (double percentage);
 
 // Properties
-public abstract string [] Warnings { get; }
+public string [] Warnings { get; }
 ```
 
 ## Explanation of Class Members
