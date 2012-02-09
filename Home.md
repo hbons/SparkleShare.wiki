@@ -27,5 +27,5 @@ http://www.github.com/hbons/SparkleShare-Design-Corner
 
 # Development
 * [[Implementing a backend]]
-* [[The Road to 1.0]]
+* [[Windows]]
 * [[Web API design]]
