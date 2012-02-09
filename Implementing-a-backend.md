@@ -1,6 +1,6 @@
 # Implementing a backend
 
-By default, SparkleShare uses Git to store and sync files. However, you can implement a custom backend to suit your needs with relative ease. It's possible to use some other version control system or some other custom protocol. This page tries to explain how to go about this.
+By default, SparkleShare uses Git to store and sync files. However, you can implement a custom backend to suit your needs with relative ease. It's possible to use an other version control system or some other custom protocol. This page tries to explain how to go about this.
 
 ## Overview
 
@@ -44,3 +44,13 @@ protected void OnProgressChanged (double percentage);
 // Properties
 public abstract string [] Warnings { get; }
 ```
+
+## Getting started
+
+Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want like the default backend <tt>Git/</tt>. Just make sure the files are added to the <tt>Makefile.am</tt> for compilation.
+
+## Notes
+
+All implemented members need to be blocking/synchronous.
+
+## Testing
