@@ -4,7 +4,7 @@ By default, SparkleShare uses Git to store and sync files. However, you can impl
 
 ## Overview
 
-There are two abstract classes that need implementing to get a working backend:
+There are two abstract classes that need extending to get a working backend:
 
 * <tt>SparkleFetcherBase</tt> takes care of the initial fetching and of a remote repository,
 * <tt>SparkleRepoBase</tt> implements the syncing algorithm to keep up to date with the remote repository.
@@ -49,10 +49,14 @@ public abstract string [] Warnings { get; }
 
 Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want like the default backend <tt>Git/</tt>. Just make sure the files are added to the <tt>Makefile.am</tt> file for compilation.
 
-Make sure that your files and classes are named properly. If your backend is called <tt>X</tt>, then name your extended classes <tt>SparkleRepoX</tt> and <tt>SparkleFetcherX</tt>.
+Make sure that your files and classes are named properly. For example: if your backend is called <tt>hg</tt>, then name your extended classes <tt>SparkleRepoHg</tt> and <tt>SparkleFetcherHg</tt>.
 
 ## Notes
 
 All implemented members need to be blocking/synchronous.
 
 ## Testing
+You can specify a backend type to use by appending it's name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
+
+* <tt>/home/project.git</tt> uses the classes <tt>SparkleRepoGit</tt>, <tt>SparkleFetcherGit</tt> as its backend
+* <tt>/home/project.hg</tt> uses the classes <tt>SparkleRepoHg</tt>, <tt>SparkleFetcherHg</tt> as its backend
