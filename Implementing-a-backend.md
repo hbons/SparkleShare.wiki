@@ -52,7 +52,6 @@ Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your b
 It's important that your files and classes are named properly. For example: if your backend is called <tt>hg</tt>, then name your extended classes <tt>SparkleRepoHg</tt> and <tt>SparkleFetcherHg</tt>.
 
 ## Notes
-
 All implemented members need to be blocking/synchronous.
 
 ## Testing
@@ -60,3 +59,12 @@ You can specify a backend type to use by appending it's name to the <tt>Remote P
 
 * <tt>/home/project.git</tt> uses the classes <tt>SparkleRepoGit</tt>, <tt>SparkleFetcherGit</tt> as its backend
 * <tt>/home/project.hg</tt> uses the classes <tt>SparkleRepoHg</tt>, <tt>SparkleFetcherHg</tt> as its backend
+
+## Explanation of Class Members
+
+* ### SparkleRepoBase
+  * sdfsdfsd
+  * dfgffddf
+* ### SparkleRepoBase
+  * sdfsdfsd
+  * dfgffddf
