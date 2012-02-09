@@ -95,13 +95,6 @@ public abstract string Identifier { get; }
 ```
 
 ```C#
-public abstract string Identifier { get; }
-// A reasonably unique name/number/hash for a project. This identifier must be the same on every client
-// Return null if your backend doesn't keep track of history
-// Git example: uses the first commit hash of the repository.
-```
-
-```C#
 public abstract string CurrentRevision { get; }
 // A string representing the current revision of the project tree.
 // Git example: the hash of the last commit
@@ -131,12 +124,31 @@ public abstract double HistorySize { get; }
 ```
 
 ### SparkleFetcherBase
+
 #### Methods
 
 ```C#
-public abstract double HistorySize { get; }
-// The size of the history of the project in bytes.
-// Git example: the size of the ".git" directory
+public abstract bool Fetch ();
+// Fetches the remote repository
+// Git example: a "git clone", plus some configuration
+```
+
+```C#
+public abstract void Stop ();
+// Stops the fetching process started by Fetch ()
+```
+
+```C#
+protected void OnProgressChanged (double progress_percentage);
+// Call this method from SyncUp () and SyncDown () when the syncing progresses
+// This gives the frontend information about the progress. Optional.
+```
+
+#### Properties
+
+```C#
+public string [] Warnings;
+// If there's anything the user needs to be aware of, add it to this array
 ```
 
 ## Testing
