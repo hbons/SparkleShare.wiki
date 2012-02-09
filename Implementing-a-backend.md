@@ -2,6 +2,12 @@
 
 By default, SparkleShare uses Git to store and sync files. However, you can implement a custom backend to suit your needs with relative ease. It's possible to use an other version control system or some other custom protocol. This page tries to explain how to go about this.
 
+## Getting started
+
+Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want (like the default backend <tt>Git/</tt>). Just make sure the files are added to the <tt>Makefile.am</tt> file for compilation.
+
+It's important that your files and classes are named properly. For example: if your backend is called <tt>hg</tt>, then name your extended classes <tt>SparkleRepoHg</tt> and <tt>SparkleFetcherHg</tt>.
+
 ## Overview
 
 There are two abstract classes that need extending to get a working backend:
@@ -45,20 +51,8 @@ protected void OnProgressChanged (double percentage);
 public abstract string [] Warnings { get; }
 ```
 
-## Getting started
-
-Put your files in <tt>SparkleLib/</tt>. You can create a subdirectory for your backend if you want (like the default backend <tt>Git/</tt>). Just make sure the files are added to the <tt>Makefile.am</tt> file for compilation.
-
-It's important that your files and classes are named properly. For example: if your backend is called <tt>hg</tt>, then name your extended classes <tt>SparkleRepoHg</tt> and <tt>SparkleFetcherHg</tt>.
-
 ## Notes
 All implemented members need to be blocking/synchronous.
-
-## Testing
-You can specify a backend type to use by appending it's name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
-
-* <tt>/home/project.git</tt> uses the classes <tt>SparkleRepoGit</tt>, <tt>SparkleFetcherGit</tt> as its backend
-* <tt>/home/project.hg</tt> uses the classes <tt>SparkleRepoHg</tt>, <tt>SparkleFetcherHg</tt> as its backend
 
 ## Explanation of Class Members
 
@@ -68,29 +62,22 @@ You can specify a backend type to use by appending it's name to the <tt>Remote P
 ```C#
 public abstract bool SyncUp ();
 // Sends changes to the remote repository
-// Returns <tt>true</tt> on success, <tt>false</tt> on failure
-// Git example: <tt>git add -A</tt>, <tt>git commit</tt> and <tt>git push</tt>
+// Returns true on success, false on failure
+// Git example: "git add -A", "git commit" and "git push"
 ```
 
 ```C#
 public abstract bool SyncDown ();
 // Gets changes from the remote repository
-// Returns <tt>true</tt> on success, <tt>false</tt> on failure
-// Git example: <tt>git fetch</tt>, <tt>git rebase</tt> and resolve any conflicts
+// Returns true on success, "false" on failure
+// Git example: "git fetch", "git rebase" and resolve any conflicts
 ```
 
 ```C#
-public abstract bool SyncUp ();
-// Sends changes to the remote repository
-// Returns <tt>true</tt> on success, <tt>false</tt> on failure
-// Git example: <tt>git add -A</tt>, <tt>git commit</tt> and <tt>git push</tt>
-```
-
-```C#
-List<SparkleChangeSet> GetChangeSets (int count)
+List<SparkleChangeSet> GetChangeSets (int count);
 // Returns a list of SparkleChangeSet objects describing the history of the project, limited by a count.
 // Return null if your backend doesn't keep track of history
-// Git example: parses <tt>git log</tt>
+// Git example: parses "git log"
 ```
 
 ```C#
@@ -99,7 +86,61 @@ protected void OnProgressChanged (double progress_percentage, string progress_sp
 // This gives the frontend information about the progress. Optional.
 ```
 
+#### Properties
+```C#
+public abstract string Identifier { get; }
+// A reasonably unique name/number/hash for a project. This identifier must be the same on every client
+// Return null if your backend doesn't keep track of history
+// Git example: uses the first commit hash of the repository.
+```
 
-2. SparkleFetcherBase
-  * sdfsdfsd
-  * dfgffddf
+```C#
+public abstract string Identifier { get; }
+// A reasonably unique name/number/hash for a project. This identifier must be the same on every client
+// Return null if your backend doesn't keep track of history
+// Git example: uses the first commit hash of the repository.
+```
+
+```C#
+public abstract string CurrentRevision { get; }
+// A string representing the current revision of the project tree.
+// Git example: the hash of the last commit
+```
+
+```C#
+public abstract bool HasRemoteChanges { get; }
+// Whether there are remote changes that we don't have yet
+// Git example: compares CurrentRevision with the remote hash retrieved with "git ls-remote"
+```
+
+```C#
+public abstract bool HasLocalChanges { get; }
+// Whether there are local changes that we haven't accounted for yet
+// Git example: a "git status"
+```
+
+```C#
+public abstract double Size { get; }
+// The size of the current revision of the project in bytes.
+```
+
+```C#
+public abstract double HistorySize { get; }
+// The size of the history of the project in bytes.
+// Git example: the size of the ".git" directory
+```
+
+### SparkleFetcherBase
+#### Methods
+
+```C#
+public abstract double HistorySize { get; }
+// The size of the history of the project in bytes.
+// Git example: the size of the ".git" directory
+```
+
+## Testing
+You can specify a backend type to use by appending it's name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
+
+* <tt>/home/project.git</tt> uses the classes <tt>SparkleRepoGit</tt>, <tt>SparkleFetcherGit</tt> as its backend
+* <tt>/home/project.hg</tt> uses the classes <tt>SparkleRepoHg</tt>, <tt>SparkleFetcherHg</tt> as its backend
