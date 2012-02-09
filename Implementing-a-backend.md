@@ -62,11 +62,11 @@ You can specify a backend type to use by appending it's name to the <tt>Remote P
 
 ## Explanation of Class Members
 
-* ### SparkleRepoBase
+1. SparkleRepoBase
   * public abstract bool SyncUp ();
     * Sends changes to the remote repository
     * Returns <tt>true</tt> on success, <tt>false</tt> on failure
     * Git example: <tt>git add -A</tt>, <tt>git commit</tt> and <tt>git push</tt>
-* ### SparkleRepoBase
+2. SparkleFetcherBase
   * sdfsdfsd
   * dfgffddf
