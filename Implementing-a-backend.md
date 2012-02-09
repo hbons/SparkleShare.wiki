@@ -1,12 +1,12 @@
 # Implementing a backend
 
-By default, SparkleShare uses Git to store and sync files. However, you can implement a custom backend to suit your needs with relative ease. This page tries to explain how to go about this.
+By default, SparkleShare uses Git to store and sync files. However, you can implement a custom backend to suit your needs with relative ease. It's possible to use some other version control system or some other custom protocol. This page tries to explain how to go about this.
 
 ## Overview
 
-There are two classes that need implementing to get a working backend.
-SparkleFetcherBase: which does the initial fetching of a remote repository, and SparkleRepoBase: which implements the 
-syncing algorithm to keep up to date with the remote repository.
+There are two classes that need implementing to get a working backend:
+* SparkleFetcherBase: takes care of the initial fetching of a remote repository;
+* SparkleRepoBase: implements the syncing algorithm to keep up the client to date with the remote repository.
 
 ### SparkleRepoBase
 ```C#
