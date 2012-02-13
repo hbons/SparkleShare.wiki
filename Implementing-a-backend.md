@@ -87,7 +87,7 @@ protected void OnProgressChanged (double progress_percentage, string progress_sp
 ```C#
 public abstract string Identifier { get; }
 // A reasonably unique name/number/hash for a project. This identifier must be the same on every client
-// Return null if your backend doesn't keep track of history
+// You must return something even if your backend does not support history
 // Git example: uses the first commit hash of the repository
 ```
 
