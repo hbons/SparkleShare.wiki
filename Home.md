@@ -14,7 +14,7 @@ http://www.github.com/NewProggie/SparkleShare-Android
 
 # Deployment
 * [[Configuration options]]
-* [[Private notification server]]
+* [[Notification service]]
 * [[Encrypting your files before transfer]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
