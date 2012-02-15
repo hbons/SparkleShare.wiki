@@ -6,10 +6,16 @@ SparkleShare uses a small script that handles update notifications between clien
 
 Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/hbons/fanout.node.js on your own server and edit the SparkleShare configuration to point to it: 
 ```
-<folder>
-   ...other stuff...
+<sparkleshare>
+  // Use your personally notification service globally...
   <announcements_url>tcp://your-server:1234</announcements_url>
-</folder>
+  
+  // ...or for a single folder
+  <folder>
+    <name>Stuff</name>
+    <announcements_url>tcp://your-server:1234</announcements_url>
+  </folder>
+</sparkleshare>
 ```
 
 ## Running your own private notification server on Ubuntu 10.04 server
