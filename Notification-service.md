@@ -4,7 +4,7 @@ SparkleShare uses a small script that handles update notifications between clien
 
 # Running your own
 
-Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/hbons/fanout.node.js on your own server and edit the SparkleShare configuration to point to it: 
+Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/hbons/fanout.node.js on your own server or make use of the [SparkleShare Dashboard](https://github.com/hbons/SparkleShare-Dashboard) (and enable its own fanout server) and edit the SparkleShare configuration to point to it: 
 ```
 <sparkleshare>
   // Use your personally notification service globally...
