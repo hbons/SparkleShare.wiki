@@ -1,0 +1,20 @@
+SparkleShare can open invites issued by servers. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<sparkleshare>
+  <invite>
+    <address>ssh://git@github.com/</address>
+    <remote_path>/hbons/Stuff</remote_path>
+    <accept_url>https://www.sparkleshare.org/test.php</accept_url>
+  </invite>
+</sparkleshare>
+```
+
+Invites file names must end with the ".xml" extension. _address_ and _remote_path_ are the values you would normally fill in into the "Add Remote Project" window. _accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST. You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
+
+Systems that have SparkleShare installed listen to the sparkleshare:// protocol handler. This way you can simply point to your invite file on the web, and the SparkleShare client will handle the rest. For example:
+
+```xml
+<a href="sparkleshare://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
+```
