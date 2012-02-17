@@ -11,7 +11,7 @@ SparkleShare can open invites issued by servers. When the user accepts an invite
 </sparkleshare>
 ```
 
-Invite file names must end with the ".xml" extension. _address_ and _remote_path_ are the values you would normally fill in into the "Add Remote Project" window. _accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST. You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
+Invite file names must end with the ".xml" extension. _address_ and _remote_path_ are the values you would normally fill in into the "Add Remote Project" window. _accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST (var named "pubkey"). You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
 
 Systems that have SparkleShare installed listen to the sparkleshare:// protocol handler. This way you can simply point to your invite file on the web, and the SparkleShare client will handle the rest. For example:
 
