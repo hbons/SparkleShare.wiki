@@ -18,3 +18,5 @@ Systems that have SparkleShare installed listen to the sparkleshare:// protocol 
 ```xml
 <a href="sparkleshare://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
 ```
+
+Where _sparkleshare://_ will be replaced by _https://_.
