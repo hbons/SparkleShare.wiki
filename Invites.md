@@ -7,6 +7,7 @@ SparkleShare can open invites issued by servers. When the user accepts an invite
     <address>ssh://git@github.com/</address>
     <remote_path>/hbons/Stuff</remote_path>
     <accept_url>https://www.sparkleshare.org/accept.php</accept_url>
+    <announcements_url>tcp://notifications.sparkleshare.org:1986</announcements_url> // Optional
   </invite>
 </sparkleshare>
 ```
