@@ -13,7 +13,7 @@ Allows you to browse your SparkleShare-Dashboard hosted files from your Android 
 http://www.github.com/NewProggie/SparkleShare-Android
 
 # Deployment
-* [[Invites]]
+* [[Invites]] and [[Plugins]]
 * [[Configuration options]]
 * [[Notification service]]
 * [[Encrypting your files before transfer]]
@@ -22,5 +22,4 @@ http://www.github.com/NewProggie/SparkleShare-Android
 
 # Development
 * [[Implementing a backend]]
-* [[Windows]]
 * [[Web API design]]
