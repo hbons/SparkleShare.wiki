@@ -1,3 +1,5 @@
+
+```C#
 // License text
 // and copyright
 
@@ -78,3 +80,4 @@ namespace SparkleShare {
         }
     }
 }
+```
