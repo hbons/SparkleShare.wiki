@@ -21,5 +21,6 @@ http://www.github.com/NewProggie/SparkleShare-Android
 * [[Using repositories as media libraries]]
 
 # Development
+* [[Coding Style]]
 * [[Implementing a backend]]
 * [[Web API design]]
