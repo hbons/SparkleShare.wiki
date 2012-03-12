@@ -5,7 +5,7 @@ The Linux, Mac and Windows desktop clients
 http://www.github.com/hbons/SparkleShare
 
 **SparkleShare-Dashboard (Alpha)**
-A server application that allows you host your own projects
+An optional server application that allows you host your own projects
 http://www.github.com/hbons/SparkleShare-Dashboard
 
 **SparkleShare-Android (Alpha)**
