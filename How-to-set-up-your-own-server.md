@@ -25,3 +25,5 @@ Open .ssh/authorized_keys in a text editor and paste the key that you previously
     echo ‘export PATH=$PATH:/path/to/git/bin’ >> ~/.profile 
 
 We’ve chosen to use the username git here because the client assumes this name. If you need to use a different username you can do so, just tell the client (in the next step) by prefixing user@ to the server address.
+
+**For a more secure git environment, please consult [this article](http://eagain.net/blog/2007/03/22/howto-host-git.html) or other such guides.**
