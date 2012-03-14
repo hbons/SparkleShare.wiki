@@ -17,7 +17,7 @@ Open .ssh/authorized_keys in a text editor and paste the key that you previously
 
     sudo chmod 700 .ssh
     sudo chmod 600 .ssh/authorized_keys
-    sudo chown -R git.git .
+    sudo chown -R git:git .
 
 ## For Macs, also add the directory containing the git binary to your PATH:
 
