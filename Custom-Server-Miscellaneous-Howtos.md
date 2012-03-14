@@ -6,7 +6,7 @@ To create a local git working folder:
 
 To allow read/write access to the repo dir group:
 
-```sudo chmod -R g+swX MyProject```
+```sudo chmod -R g+swX /home/git/MyProject```
 
 To add user "ubuntu" to group "git":
 
