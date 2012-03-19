@@ -1,9 +1,11 @@
-# Development
+# SparkleShare Wiki
+
+## Development
 * [[Contributing]]
 * [[Coding Style]]
 * [[Implementing a backend]]
 
-# Deployment
+## Deployment
 * [[Invites]] and [[Plugins]]
 * [[Configuration options]]
 * [[Notification service]]
