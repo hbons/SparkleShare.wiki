@@ -25,6 +25,7 @@ https://github.com/darvin/SparkleShare-iOS
 * [[Using repositories as media libraries]]
 
 # Development
+* [[Contributing]]
 * [[Coding Style]]
 * [[Implementing a backend]]
 * [[Web API design]]
