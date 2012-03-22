@@ -4,3 +4,12 @@
 1. Close sparkleshare.exe and ssh-agent.exe
 2. Remove %USERDATA%\Sparkleshare and %USERDATA%\AppData\Roaming\Sparkleshare
 3. Re-run Sparkleshare
+
+## Sync Issues
+
+###Windows
+1. Remove/re-add repo
+2. Check if github is working
+3. Doublecheck [permissions](https://github.com/hbons/SparkleShare/wiki/Permissions) are correct according to [this document](https://github.com/hbons/SparkleShare/wiki/How-to-set-up-your-own-server).
+
+> Note: Sparkleshare 0.8.4 has a known bug with non-ASCII characters.
