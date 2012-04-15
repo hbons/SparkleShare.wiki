@@ -18,6 +18,7 @@ There are a few default configuration options you can override by putting them i
     <name>SparkleShare</name>
     <url>ssh://git@github.com/hbons/SparkleShare</url>
     <backend>Git</backend>
+    <path>/some/different/place</path> // Optional
     <announcements_url>irc://your-irc-server:1234</announcements_url> // Optional
   </folder>
 </sparkleshare>
