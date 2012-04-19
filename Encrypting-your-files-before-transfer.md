@@ -26,7 +26,7 @@ Set up a filter for git to pass files through by adding the following lines to ~
 Tell git to run all files through the filter:
 
 ```shell
-echo "* filter=crypto" >> .gitattributes
+echo "* filter=crypto" >> .git/info/attributes
 ```
 
 All done!
