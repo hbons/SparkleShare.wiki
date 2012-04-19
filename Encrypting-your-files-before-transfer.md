@@ -20,7 +20,7 @@ Set up a filter for git to pass files through by adding the following lines to ~
 ```shell
 [filter "crypto"]
 	smudge = gpg -q --batch --no-tty --passphrase-file ".git/password" --no-use-agent --no-mdc-warning
-	clean  = gpg -q --batch --no-tty --passphrase-file ".git/password" --no-use-agent -c
+	clean  = gpg -q --batch --no-tty --passphrase-file ".git/password" --no-use-agent --symmetric
 ```
 
 Tell git to run all files through the filter:
