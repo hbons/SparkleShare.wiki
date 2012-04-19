@@ -39,7 +39,6 @@ The process for adding more clients is almost the same, just use the "Add Remote
 
 ```shell
 cd ~/SparkleShare/secrets/
-rm .gitattributes
 ls * | grep -v .git | xargs rm -rf
 ```
 
