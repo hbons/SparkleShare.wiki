@@ -4,7 +4,8 @@
 1. Close sparkleshare.exe and ssh-agent.exe
 2. Remove %userprofile%\Sparkleshare and %userprofile%\AppData\Roaming\Sparkleshare
 3. Re-run Sparkleshare
-(Maybe you want to try: [Putty Pageant](https://github.com/hbons/SparkleShare/wiki/Using-putty-pageant-as-ssh-agent) instead ssh-agent.exe
+
+(Maybe you want to try: [Putty Pageant](https://github.com/hbons/SparkleShare/wiki/Using-putty-pageant-as-ssh-agent) instead ssh-agent.exe)
 
 ###Windows xp
 1. Close sparkleshare.exe and ssh-agent.exe
