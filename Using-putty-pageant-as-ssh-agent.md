@@ -1,4 +1,4 @@
-To use Putty **Pageant **instead of **ssh-agent**.
+To use Putty **Pageant** instead of **ssh-agent**.
 ***
  1. Download full Putty file: http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.62-installer.exe
  2. Install it
