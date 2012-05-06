@@ -13,3 +13,4 @@
 * [[Notification service]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
+* [[Using Putty pageant as ssh-agent]]
