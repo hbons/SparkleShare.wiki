@@ -36,7 +36,7 @@ with the following contents:
 ```
 #!/bin/bash
 cd /usr/local/sparkleshare_notification_server
-node fanout.node.js
+node fanout.js
 ```
 
 Let's give it executable permissions:
