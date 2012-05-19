@@ -7,6 +7,7 @@ There are a few default configuration options you can override by putting them i
     <name>Hylke Bons</name>
     <email>hylkebons@gmail.com</email>
   </user>
+  <fetch_gravatars>False</fetch_gravatars>
   <folders_path>/home/user/custom/path</folders_path> // Optional
   <notifications>True</notifications> // Optional
   <folder>
