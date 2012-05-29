@@ -19,9 +19,5 @@ Having a centralised service to handle notifications is needed for a pleasant us
 </sparkleshare>
 ```
 
-## Running your own private notification server on Ubuntu 10.04 server
-
-[[Private Notification Server on Ubuntu 10.04 howto|Private Notification Server Ubuntu 10.04]]
-
 # Git hook
 There's a git hook that allows you to do manual pushes to the repo, and the SparkleShare clients will still pick it up: https://github.com/hbons/SparkleShare/blob/master/data/git-hooks/post-update
