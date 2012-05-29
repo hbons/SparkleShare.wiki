@@ -4,7 +4,7 @@ SparkleShare uses a small script that handles update notifications between clien
 
 # Running your own
 
-Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/travisghansen/fanout/ on your own server and edit the SparkleShare configuration (in `~/.config/SparkleShare/config.xml`) to point to it: 
+Having a centralised service to handle notifications is needed for a pleasant user experience. If you do feel uncomfortable with this you are able to run your own. Just run https://github.com/travisghansen/fanout/ on your own server and edit the SparkleShare configuration (in `~/.config/sparkleshare/config.xml`) to point to it: 
 
 ```xml
 <sparkleshare>
