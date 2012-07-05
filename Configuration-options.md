@@ -12,11 +12,13 @@ There are a few default configuration options you can override by putting them i
   <notifications>True</notifications> // Optional
   <folder>
     <name>SparkleShare-Design-Corner</name>
+    <identifier>f8f7d0976075daf78ed9f456976fae33e3b9bd18</identifier>
     <url>ssh://git@github.com/hbons/SparkleShare-Design-Corner</url>
     <backend>Git</backend>
   </folder>
   <folder>
     <name>SparkleShare</name>
+    <identifier>f851e0a5d3ad20d345d3eae86ec5ed1eae998405</identifier>
     <url>ssh://git@github.com/hbons/SparkleShare</url>
     <backend>Git</backend>
     <path>/some/different/place</path> // Optional
