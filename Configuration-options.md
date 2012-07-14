@@ -1,6 +1,6 @@
 There are a few default configuration options you can override by putting them in the config.xml found in the hidden ~/.config/sparkleshare/ folder (~\AppData\Roaming\sparkleshare on Windows).
 
-These may change or may be removed at any time.
+These may change or may be removed at any time, so be careful if you plan to make any manual changes.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
