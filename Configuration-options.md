@@ -9,7 +9,7 @@ These may change or may be removed at any time.
     <name>Hylke Bons</name>
     <email>hylkebons@gmail.com</email>
   </user>
-  <fetch_gravatars>False</fetch_gravatars> // Optional
+  <fetch_avatars>False</fetch_avatars> // Optional
   <notifications>True</notifications> // Optional
   <folder>
     <name>SparkleShare-Design-Corner</name>
