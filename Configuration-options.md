@@ -1,5 +1,7 @@
 There are a few default configuration options you can override by putting them in the config.xml found in the hidden ~/.config/sparkleshare/ folder (~\AppData\Roaming\sparkleshare on Windows).
 
+These may change or may be removed at any time.
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
@@ -8,7 +10,6 @@ There are a few default configuration options you can override by putting them i
     <email>hylkebons@gmail.com</email>
   </user>
   <fetch_gravatars>False</fetch_gravatars> // Optional
-  <folders_path>/home/user/custom/path</folders_path> // Optional
   <notifications>True</notifications> // Optional
   <folder>
     <name>SparkleShare-Design-Corner</name>
