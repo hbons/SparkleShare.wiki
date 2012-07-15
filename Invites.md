@@ -1,5 +1,7 @@
 SparkleShare can open invites issued by servers. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
 
+NB: Invites is not yet implemented in the Windows build, and will therefore only work on Linux and Mac. 
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
