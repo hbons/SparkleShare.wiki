@@ -24,3 +24,7 @@ Where _sparkleshare://_ will be replaced by _https://_.
 
 In 0.9.0 it is also possible to use the sparkleshare-unsafe:// protocol handler this will get the invite file over http.
 This should only be used for development purposes, since this will reveal the whole URL to someone in between you and the server. 
+
+```xml
+<a href="sparkleshare-unsafe://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
+```
