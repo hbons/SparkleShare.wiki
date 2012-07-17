@@ -24,7 +24,7 @@ Systems that have SparkleShare installed listen to the sparkleshare:// protocol 
 
 Where _sparkleshare://_ will be replaced by _https://_.
 
-In the latest sources it is also possible to use the sparkleshare-unsafe:// protocol handler this will get the invite file over http.
+In 0.9.1 it is also possible to use the sparkleshare-unsafe:// protocol handler this will get the invite file over http.
 This should only be used for development purposes, since this will reveal the whole URL to someone in between you and the server. 
 
 ```xml
