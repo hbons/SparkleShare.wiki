@@ -33,9 +33,9 @@ This should only be used for development purposes, since this will reveal the wh
 
 ***
 
-**Manually download the xml file.**
+**Manually download the invite file.**
 
-It is possible to make SparkleShare download the xml file manually(In case the protocol handlers don't work) 
+It is possible to make SparkleShare download the invite file manually(In case the protocol handlers don't work) 
 
 _Linux_
 ```xml
