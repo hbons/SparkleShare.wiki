@@ -30,3 +30,22 @@ This should only be used for development purposes, since this will reveal the wh
 ```xml
 <a href="sparkleshare-unsafe://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
 ```
+
+**Manually download the xml file.**
+
+It is possible to make SparkleShare download the xml file manually(In case the protocol handlers don't work) 
+
+_Linux_
+```xml
+> sparkleshare open sparkleshare://domain/invite.xml
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   261  100   261    0     0    825      0 --:--:-- --:--:-- --:--:--  1000
+```
+
+_Windows_
+```xml
+> cd "C:\Program Files\SparkleShare"
+> SparkleShareInviteOpener.exe http://domain/invite.xml
+Downloaded invite:  http://domain/invite.xml
+```
