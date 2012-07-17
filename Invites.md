@@ -31,6 +31,8 @@ This should only be used for development purposes, since this will reveal the wh
 <a href="sparkleshare-unsafe://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
 ```
 
+***
+
 **Manually download the xml file.**
 
 It is possible to make SparkleShare download the xml file manually(In case the protocol handlers don't work) 
