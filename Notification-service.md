@@ -20,4 +20,4 @@ Having a centralised service to handle notifications is needed for a pleasant us
 ```
 
 # Git hook
-There's a git hook that allows you to do manual pushes to the repo, and the SparkleShare clients will still pick it up: https://github.com/hbons/SparkleShare/blob/master/data/git-hooks/post-update
+There's a git hook that allows you to do manual pushes to the repo, and the SparkleShare clients will still pick it up: https://github.com/hbons/sparkleshare-git-hook
