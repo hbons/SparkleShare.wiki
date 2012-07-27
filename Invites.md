@@ -8,6 +8,7 @@ NB: Invites are not yet implemented in the Windows build, and will therefore onl
   <invite>
     <address>ssh://git@github.com/</address>
     <remote_path>/hbons/Stuff</remote_path>
+    <fingerprint>16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48</fingerprint>
     <accept_url>https://www.sparkleshare.org/accept.php</accept_url> // Optional
     <announcements_url>tcp://notifications.sparkleshare.org:1986</announcements_url> // Optional
   </invite>
