@@ -152,7 +152,7 @@ public string [] Warnings;
 All implemented members need to be blocking/synchronous.
 
 ## Testing
-You can specify a backend type to use by appending it's name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
+You can specify a backend type to use by appending its name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
 
 * <tt>/home/project.git</tt> uses the classes <tt>SparkleLib.Git.SparkleRepo</tt>, <tt>SparkleLib.Git.SparkleFetcher</tt> as its backend
 * <tt>/home/project.hg</tt> uses the classes <tt>SparkleLib.Hg.SparkleRepo</tt>, <tt>SparkleLib.Hg.SparkleFetcher</tt> as its backend
