@@ -27,3 +27,11 @@ These may change or may be removed at any time, so be careful if you plan to mak
   </folder>
 </sparkleshare>
 ```
+
+To change a project's path:
+
+1. Add the project
+2. Stop SparkleShare
+3. Move the project
+4. Edit the config, path being the parent folder
+5. Start SparkleShare
