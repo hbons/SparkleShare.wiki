@@ -6,4 +6,4 @@ Users (and most developers) don't need to care about this.
 3. Add WiX's `bin` directory to your system `PATH`.
 4. Open a terminal in the `SparkleShare/Windows` directory.
 5. Run `candle SparkleShare.wxs`
-6. Run `light SparkleShare.wixobj`
+6. Run `light -ext  WixUlExtension SparkleShare.wixobj`
