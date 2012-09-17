@@ -20,3 +20,6 @@
 3. Doublecheck [permissions](https://github.com/hbons/SparkleShare/wiki/Permissions) are correct according to [this document](https://github.com/hbons/SparkleShare/wiki/How-to-set-up-your-own-server).
 
 > Note: Sparkleshare 0.8.4 has a known bug with non-ASCII characters.
+
+###Mac
+Whenever you see issue with the sync, consult the debug log: `˜.config/sparkleshare/debug_log.txt`
