@@ -22,4 +22,4 @@
 > Note: Sparkleshare 0.8.4 has a known bug with non-ASCII characters.
 
 ###Mac
-Whenever you see issue with the sync, consult the debug log: `˜.config/sparkleshare/debug_log.txt`
+Whenever you see issue with the sync, consult the debug log: `~/.config/sparkleshare/debug_log.txt`
