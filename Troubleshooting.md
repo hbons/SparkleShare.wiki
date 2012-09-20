@@ -23,3 +23,7 @@
 
 ###Mac
 Whenever you see issue with the sync, consult the debug log: `~/.config/sparkleshare/debug_log.txt`
+
+###Git
+1. Git does not work with symbolic links, so if you have any in a project it will not sync.
+2. Git must have permissions on the files in a project.
