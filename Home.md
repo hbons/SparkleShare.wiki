@@ -7,10 +7,11 @@
 * [[Implementing a backend]]
 
 ## Deployment
-* [[Troubleshooting]]
+* [[Encryption]]
 * [[Invites]] and [[Plugins]]
 * [[Configuration options]]
 * [[Notification service]]
+* [[Troubleshooting]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
 * [[Using Putty pageant as ssh-agent]]
