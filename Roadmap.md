@@ -3,9 +3,9 @@ Here's the (admittedly brief) feature roadmap for a sparkly future.
 ```
 .
 .
-.
-|
-+--- You are here
+.                    O
+|                   /|\
++--- You are here   / \
 |
 +--- Add the ability to scroll through the full history in the event log and
 |    to restore older versions or deleted files
