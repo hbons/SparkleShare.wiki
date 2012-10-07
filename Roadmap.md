@@ -21,6 +21,8 @@ Here's the (admittedly brief) feature roadmap for a sparkly future.
 |
 +--- Localisations
 |
++--- Show file icon emblems on syncing files
+|
 +--- version 3.0
 |
 .
