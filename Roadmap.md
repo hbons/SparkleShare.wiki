@@ -7,8 +7,8 @@ Here's the (admittedly brief) feature roadmap for a sparkly future.
 |
 +--- Add the ability to restore older versions or deleted files from the event log (#229)
 |
-|                    O
-|                   /|\
+|                    O/
+|                   /|
 +--- You are here   / \
 |
 +--- version 1.0
