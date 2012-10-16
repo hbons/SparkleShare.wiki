@@ -3,12 +3,13 @@ Here's the (admittedly brief) feature roadmap for a sparkly future.
 ```
 .
 .
-.                    O
+.                    
+|
++--- Add the ability to restore older versions or deleted files from the event log (#229)
+|
+|                    O
 |                   /|\
 +--- You are here   / \
-|
-+--- Add the ability to scroll through the full history in the event log and
-|    to restore older versions or deleted files (#229)
 |
 +--- version 1.0
 |
