@@ -68,7 +68,7 @@ namespace SparkleShare {
                     
                     } else {
                         unicorn.Fart ();
-                        Sparkle ()
+                        Sparkle ();
                     }
                     
                     unicorn.Jump ();
