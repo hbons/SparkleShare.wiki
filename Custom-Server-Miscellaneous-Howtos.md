@@ -27,4 +27,10 @@ Useful for other commands.
 
 `git push` - Save the changes. (If you receive an error message, check that the user has read/write permissions on the git repo dir/files.)
 
+##Creating Git container for use with Sparkle Share
+
+If you are not setting this up on Linux, and can't use [Dazzle](https://github.com/hbons/Dazzle) to set up Git, or want to do it yourself, you will need to create a 'bare' container on the system you plan to use as your Sparkle Share server, after installing Git, of course.
+
+`git init --bare /Path/To/NAME.git`
+
 ##
