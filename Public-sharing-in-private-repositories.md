@@ -59,6 +59,6 @@ First, we are going to add a new folder action script. Open the AppleScript Edit
 
 Save the script into the built-in folder action scripts located in Macintosh HD -> Libraries -> Scripts -> Folder Action Scripts. Let's say we name it _sparkleshare - generate link.scpt_.
 
-Now right-click on your "Public" folder and select _Configure Folder Actions_. This will launch an AppleScript utility called _Folder Actions Setup_. First, notice a checkbox titled "Enable Folder Actions", select this checkbox to turn on Folder Action. Then click on the (+) button on the right hand size of the window and select _sparkleshare - generate link.scpt_.  
+Now right-click on your "Public" folder and select _Configure Folder Actions_. This will launch an AppleScript utility called _Folder Actions Setup_. Notice a checkbox titled "Enable Folder Actions", select this checkbox to turn on Folder Action. Then click on the (+) button on the right hand size of the window and select _sparkleshare - generate link.scpt_.  
 
 Now, every time you drop a file on the "Public" folder, the clipboard will contain the public link so you will be able to paste it (cmd+v) easily.  
