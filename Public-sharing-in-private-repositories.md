@@ -1,6 +1,6 @@
 Here is a workaround to publicly share archives in a private repository on a **Linux** server. The only prerequisite is to have installed a web server like **Apache2**.  
 
-First, on your SparkleShare client, add a folder into your repository like for example a folder named "Public". At the end of this tutorial, all the archives of the "Public" folder will be available via the apache web server. 
+First, on your SparkleShare client, add a directory into your repository like for example a folder named "Public". At the end of this tutorial, all the archives of the "Public" folder will be available via the apache web server. 
 
 Second, on your GIT server, clone your repository somewhere (for example in your home directory) This can be done with the command:
  
