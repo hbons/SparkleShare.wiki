@@ -45,17 +45,15 @@ First, we are going to add a new folder action script. Open the AppleScript Edit
     		
     		set fist_item to item 1 of added_items
     		tell application "System Events"
-                        --get the name of the first added file
+    			--get the name of the first added file
     			set the file_name to the name of fist_item
     		end tell
     		
     		tell application "Finder"
-                        --construct the url and copy it to the clipboard 
+    			--construct the url and copy it to the clipboard 
     			set the clipboard to "http://www.jonserver.com/public/" & the file_name
     		end tell
-    		
     		beep
-    		
     	end try
     end adding folder items to
 
