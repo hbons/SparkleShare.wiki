@@ -29,3 +29,38 @@ Now restart the cron service:
     sudo /etc/init.d/cron restart
 
 And that's all! Now, if you drop a file "example.txt" in the public folder of your SparkleShare client, it will be available (at most one minute later) http://www.jonserver.com/public/example.txt
+
+## Automatic file link generation (Mac only)
+
+If your SparkleShare client run on a Mac you can automatically generate and send to the clipboard the link of the file you drop on the public folder, so you can paste it anywhere. This can be done easily with Mac folder actions and a simple apple script.
+
+First, we are going to add a new folder action script. Open the AppleScript Editor and create the following script (change the url near the end to yours): 
+
+    on adding folder items to this_folder after receiving added_items
+    	try
+    		tell application "Finder"
+    			--get the name of the folder
+    			set the folder_name to the name of this_folder
+    		end tell
+    		
+    		set fist_item to item 1 of added_items
+    		tell application "System Events"
+                        --get the name of the first added file
+    			set the file_name to the name of fist_item
+    		end tell
+    		
+    		tell application "Finder"
+                        --construct the url and copy it to the clipboard 
+    			set the clipboard to "http://www.jonserver.com/public/" & the file_name
+    		end tell
+    		
+    		beep
+    		
+    	end try
+    end adding folder items to
+
+Save the script into the built-in folder action scripts located in Macintosh HD -> Libraries -> Scripts -> Folder Action Scripts. Let's say we name it _sparkleshare - generate link.scpt_.
+
+Now right-click on your "Public" folder and select _Configure Folder Actions_. This will launch an AppleScript utility called _Folder Actions Setup_. First, notice a checkbox titled "Enable Folder Actions", select this checkbox to turn on Folder Action. Then click on the (+) button on the right hand size of the window and select _sparkleshare - generate link.scpt_.  
+
+Now, every time you drop a file on the "Public" folder, the clipboard will contain the public link so you will be able to paste it (cmd+v) easily.  
