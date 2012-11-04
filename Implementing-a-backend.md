@@ -152,9 +152,9 @@ public string [] Warnings;
 All implemented members need to be blocking/synchronous.
 
 ## Testing
-You can specify a backend type to use by appending its name to the <tt>Remote Path</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
+You can specify a backend type to use by prepending its name to the <tt>Address</tt> value in the <tt>Add Hosted Project</tt> dialog. For example:
 
-* <tt>/home/project.git</tt> uses the classes <tt>SparkleLib.Git.SparkleRepo</tt>, <tt>SparkleLib.Git.SparkleFetcher</tt> as its backend
-* <tt>/home/project.hg</tt> uses the classes <tt>SparkleLib.Hg.SparkleRepo</tt>, <tt>SparkleLib.Hg.SparkleFetcher</tt> as its backend
+* <tt>ssh+git://sparkleshare.org/</tt> uses the classes <tt>SparkleLib.Git.SparkleRepo</tt>, <tt>SparkleLib.Git.SparkleFetcher</tt> as its backend
+* <tt>ssh+hg://sparkleshare.org/</tt> uses the classes <tt>SparkleLib.Hg.SparkleRepo</tt>, <tt>SparkleLib.Hg.SparkleFetcher</tt> as its backend
 
 Click <tt>Add</tt> and if you did everything well, your repo should now be sparkling away! :)
