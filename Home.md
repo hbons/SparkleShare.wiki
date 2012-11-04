@@ -15,5 +15,4 @@
 * [[Troubleshooting]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
-* [[Using Putty pageant as ssh-agent]]
 * [[Public sharing in private repositories]]
