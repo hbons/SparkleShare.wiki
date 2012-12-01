@@ -1,4 +1,14 @@
-SparkleShare can open invites issued by servers. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
+SparkleShare can link to a host with a click of a button. It can open small .xml files called "invites" issued by hosts to link up with a host without users having to enter any configuration. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
+
+When SparkleShare is running, it will open any file linked to with the `sparkleshare://` protocol handler. For example, on a web page:
+
+```xml
+<a href="sparkleshare://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
+```
+
+SparkleShare will strip off the `sparkleshare://` and replace it by `https://`.
+
+This is what an invite file looks like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -17,11 +27,7 @@ Invite file names must end with the ".xml" extension. _address_ and _remote_path
 
 Systems that have SparkleShare installed listen to the sparkleshare:// protocol handler. This way you can simply point to your invite file on the web, and the SparkleShare client will handle the rest. For example:
 
-```xml
-<a href="sparkleshare://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
-```
 
-Where _sparkleshare://_ will be replaced by _https://_.
 
 In 0.9.1 it is also possible to use the sparkleshare-unsafe:// protocol handler this will get the invite file over http.
 This should only be used for development purposes, since this will reveal the whole URL to someone in between you and the server. 
