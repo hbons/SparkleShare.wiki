@@ -6,9 +6,9 @@ When SparkleShare is running, it will open any file linked to with the `sparkles
 <a href="sparkleshare://path/to/the/invite.xml">Click here to add this project to SparkleShare</a>
 ```
 
-SparkleShare will strip off the `sparkleshare://` and replace it by `https://`.
+SparkleShare will replace the `sparkleshare://` with `https://` and uses the resulting url to fetch the invite.
 
-This is what an invite file looks like:
+Invites file names must end with `.xml`. Here's what an invite file looks like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -23,7 +23,13 @@ This is what an invite file looks like:
 </sparkleshare>
 ```
 
-Invite file names must end with the ".xml" extension. _address_ and _remote_path_ are the values you would normally fill in into the "Add Remote Project" window. _accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST (var named "public_key"). You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
+`address` The value normally typed into the `Address` field of the `Add Remote Project` dialog, with optional protocol and username.
+
+`remote_path` The value normally typed into the `Remote Path` field of the `Add Remote Project` dialog
+
+`fingerprint`
+
+_accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST (var named "public_key"). You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
 
 Systems that have SparkleShare installed listen to the sparkleshare:// protocol handler. This way you can simply point to your invite file on the web, and the SparkleShare client will handle the rest. For example:
 
