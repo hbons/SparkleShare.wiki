@@ -1,4 +1,4 @@
-SparkleShare can link to a host with a click of a button. It can open small .xml files called "invites" issued by hosts to link up with a host without users having to enter any configuration. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
+SparkleShare can link to a host with a click of a button. It can open small `xml` files called `invites` issued by hosts to link up with a host without users having to enter any configuration. When the user accepts an invite, SparkleShare is automatically configured to use a repository, and the user's public key is automatically uploaded.
 
 When SparkleShare is running, it will open any file linked to with the `sparkleshare://` protocol handler. For example, on a web page:
 
