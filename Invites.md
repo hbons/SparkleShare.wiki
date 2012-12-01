@@ -27,7 +27,7 @@ Invites file names must end with `.xml`. Here's what an invite file looks like:
 
 `remote_path` The value normally typed into the `Remote Path` field of the `Add Remote Project` dialog
 
-`fingerprint`
+`fingerprint` The host's fingerprint. You can find it by running `ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub `
 
 _accept_url_ is the url SparkleShare sends the user's public key to using HTTP POST (var named "public_key"). You want to make sure this url is only valid for a short period of time and uses HTTP Secure.
 
