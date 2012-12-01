@@ -31,19 +31,4 @@ Invites file names must end with `.xml`. Here's what an invite file looks like:
 
 `accept_url` is the url SparkleShare sends the client's public key to using HTTP POST (in the variable name called "public_key"). You want to make sure this url is only valid for a short period of time and uses HTTP Secure. It's your host's task to make sure access is granted to this key. After this the host should return the HTTP OK (200) status, so SparkleShare can continue to fetching the repository.
 
-It is also possible to use the sparkleshare-unsafe:// protocol handler. This will force SparkleShare to fetch the invite file over unencrypted HTTP and should therefore only be used for development/testing purposes, as this will reveal the whole URL to someone between you and the server. 
-
-It is also possible to make SparkleShare download the invite file manually (in case the protocol handlers don't work).
-
-On Linux:
-
-```
-sparkleshare open sparkleshare://domain/invite.xml
-```
-
-On Windows: 
-
-```
-cd "C:\Program Files\SparkleShare"
-SparkleShareInviteOpener.exe http://domain/invite.xml
-```
+It is also possible to use the sparkleshare-unsafe:// protocol handler. This will force SparkleShare to fetch the invite file over unencrypted HTTP and should therefore only be used for development/testing purposes, as this will reveal the whole URL to someone between you and the server.
