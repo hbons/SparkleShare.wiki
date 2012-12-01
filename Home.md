@@ -8,7 +8,7 @@
 * [[Implementing a backend]]
 
 ## Deployment
-* [[Encryption]]
+* [[Client Side Encryption]]
 * [[Invites]] and [[Plugins]]
 * [[Configuration options]]
 * [[Notification service]]
