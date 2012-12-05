@@ -1,8 +1,4 @@
 # SparkleShare Wiki
-## Quick Setup
-
-## Building for other Linux Distributions
-* [[LinuxMint Xfce]]
 
 ## Development
 * [[Contributing]]
