@@ -11,7 +11,6 @@
 * [[Invites]] and [[Plugins]]
 * [[Configuration options]]
 * [[Notification service]]
-* [[Troubleshooting]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
 * [[Public sharing in private repositories]]
