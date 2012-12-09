@@ -7,3 +7,5 @@ Make sure your password is strong, as it can can't be changed later. If you forg
 You can also add more clients like you normally would too: you'll again be asked for the password to decrypt the files once they've been downloaded.
 
 Please note that although file contents can't be retrieved on the server, file names can be.
+
+Tutorial: [[Client-Side-Online-Decryption-of-Text-Files-Using-git-instaweb]]
