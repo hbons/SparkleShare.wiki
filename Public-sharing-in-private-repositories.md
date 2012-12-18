@@ -8,7 +8,7 @@ Second, on your GIT server, clone your repository somewhere (for example in your
 
 You can remove all the directories unless "Public". Let's say that the Public folder is located in "/home/jon/MyRepo"
 
-Now we have to make this directory available to the Apache web server. There are several ways to do that: a link, an alias... But **Be careful!** if you decided to clone the GIT repository inside your home directory do not allow the server to show your home! Let's say the public folder is accesible via: http://www.jonserver.com/public
+Now we have to make this directory available to the Apache web server. There are several ways to do that: a link, an alias... But **Be careful!** if you decided to clone the GIT repository inside your home directory do not allow the server to show your home! Let's say the public folder is accesible via: http://www.example.com/public
 
 And now the last step. If you drop a file on the public folder of the SparkleShare client, this file will not be available in _/home/jon/MyRepo/Public_ until you run a **git checkout** on your server. Doing it manually is not an option, but we can use _cron_ to automatically run the checkout every minute. In order to do that, just create the following script in your home directory, let's say we name it "update_public.sh":
   
