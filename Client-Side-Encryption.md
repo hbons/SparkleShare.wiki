@@ -1,6 +1,6 @@
 SparkleShare has the option to encrypt your files using `OpenSSL`'s implementation of `AES-256-CBC` before they are being sent over to the host. This feature only works for new projects.
 
-To use this feature, simply create an empty Git repository, but make sure it has `-crypto` in its name. Add the project to SparkleShare as you normally would and you'll be ask to provide a password.
+To use this feature, simply create an empty Git repository, but make sure it has `-crypto` in its name. Add the project to SparkleShare as you normally would and you'll be asked to provide a password.
 
 Make sure your password is strong, as it can can't be changed later. If you forget your password your files will be lost forever (unless scientists invent a working quantum computer and you can get one for a reasonable price).
 
