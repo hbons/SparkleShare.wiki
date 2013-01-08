@@ -29,7 +29,7 @@ public abstract List<SparkleChangeSet> GetChangeSets (int count);
 protected void OnProgressChanged (double progress_percentage, string progress_speed);
 
 // Properties
-public abstract string Identifier { get; }
+public virtual string Identifier { get; }
 public abstract string CurrentRevision { get; }
 public abstract bool HasRemoteChanges { get; }
 public abstract bool HasLocalChanges { get; }
