@@ -14,4 +14,3 @@
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
 * [[Public sharing in private repositories]]
-* [[Frequently Asked Questions]]
