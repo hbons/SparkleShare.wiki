@@ -8,4 +8,6 @@ You can also add more clients like you normally would too: you'll again be asked
 
 Please note that although file contents can't be retrieved on the server, file names can be.
 
+Also: simultaneous edits are not merged by git since it has no access to the contents of the files. So this means that two edits in different parts of a file will always lead to conflicted versions, even when they could be merged by git (which is what happens when the repo is not encrypted).
+
 Tutorial: [[Client-Side-Online-Decryption-of-Text-Files-Using-git-instaweb]]
