@@ -62,3 +62,14 @@ Save the script into the built-in folder action scripts located in Macintosh HD 
 Now right-click on your "Public" folder and select _Configure Folder Actions_. This will launch an AppleScript utility called _Folder Actions Setup_. Notice a checkbox titled "Enable Folder Actions", select this checkbox to turn on Folder Action. Then click on the (+) button on the right hand size of the window and select _sparkleshare - generate link.scpt_.  
 
 Now, every time you drop a file on the "Public" folder, the clipboard will contain the public link so you will be able to paste it (cmd+v) easily.  
+
+## Implementing Server Side Logic
+
+While Sparkleshare is a Git repository and as illustrated in the beginning of this page you can use Git itself to pull and push the sources. The only problem with this approach is that there is a delay between pushes and pulls. The solution lies with the notification system of Sparkleshare. Sparkleshare uses the fanout server to broadcast notifications between clients to indicate changes to a repository. A developer can hook into this mechanism making it possible for server side applications to push and pull in the same manner as any other client. 
+
+In specific the code that illustrates the technique is shown in the git hook project. https://github.com/hbons/sparkleshare-git-hook/blob/master/post-update. A developer would then need to execute the git logic as illustrated by the following shell code to push changes:
+
+    CHANNEL=$(git show HEAD:.sparkleshare)
+    MESSAGE=$(git rev-list HEAD | head -n 1)
+
+And to receive changes the developer has to listen for similar messages. To make the pull work properly before the third party server application can receive the messages they need to subscribe to them as per the channel shell code.
