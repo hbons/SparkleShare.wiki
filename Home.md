@@ -1,16 +1,16 @@
 # SparkleShare Wiki
 
-## Development
-* [[Contributing]]
-* [[Roadmap]]
-* [[Coding Style]]
-* [[Implementing a backend]]
-
 ## Deployment
-* [[Client Side Encryption]]
 * [[Invites]] and [[Plugins]]
+* [[Client Side Encryption]]
 * [[Configuration options]]
 * [[Notification service]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
 * [[Public sharing in private repositories]]
+
+## Development
+* [[Contributing]]
+* [[Roadmap]]
+* [[Coding Style]]
+* [[Implementing a backend]]
