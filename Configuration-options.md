@@ -9,7 +9,7 @@ These may change or may be removed at any time, so be careful if you plan to mak
     <name>Hylke Bons</name>
     <email>hylkebons@gmail.com</email>
   </user>
-  <folders_path>/some/other/parent/folder</folders_path> // Optional
+  <folders_path>/Users/hbons/SparkleShare</folders_path> // Optional
   <fetch_avatars>False</fetch_avatars> // Optional
   <notifications>True</notifications> // Optional
   <folder>
@@ -19,9 +19,9 @@ These may change or may be removed at any time, so be careful if you plan to mak
     <backend>Git</backend>
   </folder>
   <folder>
-    <name>SparkleShare</name>
+    <name>gnome-emoji</name>
     <identifier>f851e0a5d3ad20d345d3eae86ec5ed1eae998405</identifier>
-    <url>ssh://git@github.com/hbons/SparkleShare</url>
+    <url>ssh://git@github.com/hbons/gnome-emoji</url>
     <backend>Git</backend>
     <announcements_url>tcp://server:80</announcements_url> // Optional
   </folder>
