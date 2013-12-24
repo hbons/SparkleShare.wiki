@@ -1,6 +1,7 @@
 # SparkleShare Wiki
 
 ## Deployment
+* [[File names and types]]
 * [[Invites]] and [[Plugins]]
 * [[Client Side Encryption]]
 * [[Configuration options]]
