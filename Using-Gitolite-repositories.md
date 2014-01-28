@@ -9,6 +9,27 @@ First, each Sparkleshare user will need RW+ access to your Gitolite repository. 
 
 Second, each user's key must be added to Gitolite. These take the form of ".pub" files in the keydir folder of gitolite's admin repo. If your users are using the default keys that Sparkleshare generates, the "Usernames's link code.txt" file that Sparkleshare generates is all you need - copy that file into the "keydir" folder and rename it "sparkleuser.pub" (or similar).
 
+Since SparkleShare creates a new private key for each computer, you have to add a new public key for each computer that is going to connect to the repo. You can try the following template for creating shares:
+
+	@[user1]sparkle    =   [user1]sparkle[pc1] [user1]sparkle[pc2]
+	@[user2]sparkle    =   [user2]sparkle[pc1] [user2]sparkle[pc2]
+	[user1]-[[user2]-][crypto-]share = "Shared box"
+	repo     [user1]-[[user2]-][crypto-]share
+		RW+ =   @[user1]sparkle @[user2]sparkle
+		
+	# e.g. Jim's own repo
+	@jimsparkle    =   jimsparklepc1 jimsparklepc2
+	jim-share = "Jim's box"
+	repo     jim-share
+		RW+ =   @jimsparkle		
+	
+	# e.g Jim and Bob's shared encrypted repo
+	@jimsparkle    =   jimsparklepc1 jimsparklepc2
+	@bobsparkle    =   bobsparklepc1 bobsparklepc2
+	jim-bob-crypto-share = "Shared encrypted box"
+	repo     jim-bob-crypto-share
+		RW+ =   @jimsparkle @bobsparkle		
+
 Commit and push the gitolite-admin repository for these changes to take effect. The repository should now exist on the server.
 
 ## Adding your Gitolite repository as a remote folder in Sparkleshare
