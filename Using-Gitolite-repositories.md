@@ -11,24 +11,24 @@ Second, each user's key must be added to Gitolite. These take the form of ".pub"
 
 Since SparkleShare creates a new private key for each computer, you have to add a new public key for each computer that is going to connect to the repo. You can try the following template for creating shares:
 
-	@[user1]sparkle    =   [user1]sparkle[pc1] [user1]sparkle[pc2]
-	@[user2]sparkle    =   [user2]sparkle[pc1] [user2]sparkle[pc2]
+	@sparkle[user1]    =   sparkle[user1][pc1] sparkle[user1][pc2]
+	@sparkle[user2]    =   sparkle[user2][pc1] sparkle[user2][pc2]
 	[user1]-[[user2]-][crypto-]share = "Shared box"
 	repo     [user1]-[[user2]-][crypto-]share
-		RW+ =   @[user1]sparkle @[user2]sparkle
+		RW+ =   @sparkle[user1] @sparkle[user2]
 		
 	# e.g. Jim's own repo
-	@jimsparkle    =   jimsparklepc1 jimsparklepc2
+	@sparklejim    =   sparklejimpc1 sparklejimpc2
 	jim-share = "Jim's box"
 	repo     jim-share
-		RW+ =   @jimsparkle		
+		RW+ =   @sparklejim		
 	
 	# e.g Jim and Bob's shared encrypted repo
-	@jimsparkle    =   jimsparklepc1 jimsparklepc2
-	@bobsparkle    =   bobsparklepc1 bobsparklepc2
+	@sparklejim    =   sparklejimpc1 sparklejimpc2
+	@sparklebob    =   sparklebobpc1 sparklebobpc2
 	jim-bob-crypto-share = "Shared encrypted box"
 	repo     jim-bob-crypto-share
-		RW+ =   @jimsparkle @bobsparkle		
+		RW+ =   @sparklejim @sparklebob		
 
 Commit and push the gitolite-admin repository for these changes to take effect. The repository should now exist on the server.
 
