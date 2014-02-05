@@ -28,10 +28,15 @@ These may change or may be removed at any time, so be careful if you plan to mak
 </sparkleshare>
 ```
 
-To change a project's path:
+### To change a project's path
 
 1. Add the project
 2. Stop SparkleShare
 3. Move the project
-4. Edit the config, path being the parent folder
+4. Edit the config, `folders_path` being the parent folder
 5. Start SparkleShare
+
+### To use avatar
+
+1. Add an avatar at http://gravatar.com for the `email` config value
+2. SparkleShare will then pull down the avatar from there into `~/.config/sparkleshare/avatars/` folder (`%USERPROFILE%\AppData\Roaming\sparkleshare\avatars\` on Windows)
