@@ -36,7 +36,9 @@ These may change or may be removed at any time, so be careful if you plan to mak
 4. Edit the config, `folders_path` being the parent folder
 5. Start SparkleShare
 
-### To use avatar
+### To use your avatar
 
 1. Add an avatar at http://gravatar.com for the `email` config value
-2. SparkleShare will then pull down the avatar from there into `~/.config/sparkleshare/avatars/` folder (`%USERPROFILE%\AppData\Roaming\sparkleshare\avatars\` on Windows)
+2. Add in the `<fetch_avatars>True</fetch_avatars>` config option
+3. Restart SparkleShare
+4. SparkleShare will then pull down the avatar from there into `~/.config/sparkleshare/avatars/` folder (`%USERPROFILE%\AppData\Roaming\sparkleshare\avatars\` on Windows)
