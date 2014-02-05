@@ -1,4 +1,4 @@
-There are a few default configuration options you can override by putting them in the `config.xml` found in the hidden `~/.config/sparkleshare/` folder (`%USERPROFILE%\AppData\Roaming\sparkleshare\` on Windows).
+There are a few default configuration options you can override by putting them in the `config.xml` found in the hidden `~/.config/sparkleshare/` folder (`%APPDATA%\sparkleshare\` on Windows).
 
 These may change or may be removed at any time, so be careful if you plan to make any manual changes.
 
@@ -41,4 +41,4 @@ These may change or may be removed at any time, so be careful if you plan to mak
 1. Add an avatar at http://gravatar.com for the `email` config value
 2. Add in the `<fetch_avatars>True</fetch_avatars>` config option
 3. Restart SparkleShare
-4. SparkleShare will then pull down the avatar from there into `~/.config/sparkleshare/avatars/` folder (`%USERPROFILE%\AppData\Roaming\sparkleshare\avatars\` on Windows)
+4. SparkleShare will then pull down the avatar from there into `~/.config/sparkleshare/avatars/` folder (`%APPDATA%\sparkleshare\avatars\` on Windows)
