@@ -4,11 +4,14 @@
 * [[File names and types]]
 * [[Invites]] and [[Plugins]]
 * [[Client Side Encryption]]
-* [[Configuration options]]
 * [[Notification service]]
+* [[Public sharing in private repositories]]
+
+## Configuration and Use
+* [[Configuration options]]
+* [[Using SparkleShare with Github Private Repos]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
-* [[Public sharing in private repositories]]
 
 ## Development
 * [[Contributing]]
