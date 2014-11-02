@@ -1,3 +1,4 @@
+Based on [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/)
 ```C#
 // License text
 // and copyright
