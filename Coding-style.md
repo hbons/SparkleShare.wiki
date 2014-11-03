@@ -17,7 +17,7 @@ namespace SparkleShare {
 
     public class CodingStyle {
         
-        public string [] NyanCats { get; private set; };
+        public string [] NyanCats { get; private set; }
         public NyanCats cats;
         
         private int number_of_unicorns;
