@@ -13,6 +13,7 @@ These may change or may be removed at any time, so be careful if you plan to mak
   <fetch_avatars>False</fetch_avatars> // Optional
   <notifications>True</notifications> // Optional
   <folder>
+    <path>/Users/hbons/Desktop</path> // Optional
     <name>SparkleShare-Design-Corner</name>
     <identifier>f8f7d0976075daf78ed9f456976fae33e3b9bd18</identifier>
     <url>ssh://git@github.com/hbons/SparkleShare-Design-Corner</url>
