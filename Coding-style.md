@@ -1,4 +1,7 @@
 Based on [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/)
+
+Use [VS Settings Switcher](https://visualstudiogallery.msdn.microsoft.com/fa71b090-7a6d-49a3-98aa-54d5e3feaa6b) in Visual Studio along with SparkleShare.vssettings to automatically adhere to coding styles
+
 ```C#
 // License text
 // and copyright
