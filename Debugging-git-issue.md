@@ -1,6 +1,6 @@
 # Debugging git issues
 
-## git pack-objects died
+## pack-objects died
 With huge files in the git repository you might run into the situation that SparkleShare cannot push or clone a repository. If you try to clone the repository manually or check the SparkleShare log you might find this error.
 
     21:38:34 | Git | SparkleShareTest | remote: error: pack-objects died of signal 9
