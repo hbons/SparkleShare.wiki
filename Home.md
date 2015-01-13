@@ -19,3 +19,4 @@
 * [[Coding Style]]
 * [[Implementing a backend]]
 * [[Debugging in VS]]
+* [[Debugging git issue]]
