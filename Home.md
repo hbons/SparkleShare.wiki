@@ -9,7 +9,7 @@
 
 ## Configuration and Use
 * [[Configuration options]]
-* [[Using SparkleShare with Github Private Repos]]
+* [[Using SparkleShare with Github Repos]]
 * [[Using Gitolite repositories]]
 * [[Using repositories as media libraries]]
 
