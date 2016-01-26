@@ -2,7 +2,7 @@ There are a few default configuration options you can override by putting them i
 
 These may change or may be removed at any time, so be careful if you plan to make any manual changes.
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
   <user>
