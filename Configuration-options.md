@@ -34,7 +34,9 @@ These may change or may be removed at any time, so be careful if you plan to mak
 1. Add the project
 2. Stop SparkleShare
 3. Move the project
-4. Edit the config, set `folders_path` to the new parent folder
+4. Edit the config `folder` section for the project
+    1. Set `path` to the new parent folder
+    2. Change `name` if you rename the folder as well
 5. Start SparkleShare
 
 ### To use your avatar
