@@ -3,3 +3,13 @@
 1. **Add your repo to SparkleShare:** You'll do this the usual way, by clicking the SparkleShare icon in the menubar, choosing the "SparkleShare" submenu, then choosing "Add Hosted Project ..."
 
 This is required for both public and private repos.
+
+For your own GitHub Enterprise server, choose 'own server'.
+
+The two fields in the 'Add Hosted Project' repo are in the style of 
+
+1. (Address) ssh://git@your_ghe_domain_name
+2. (RemotePath) Organization/RepoName
+
+Note - no .git suffix.
+Note2 - yes, the user is 'git' not your userid (you did register your SSH key right?)
