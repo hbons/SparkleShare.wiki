@@ -4,6 +4,8 @@
 
 This is required for both public and private repos.
 
+## Your own GitHub Enterprise server
+
 For your own GitHub Enterprise server, choose 'own server'.
 
 The two fields in the 'Add Hosted Project' repo are in the style of 
