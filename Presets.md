@@ -1,11 +1,11 @@
-The plugin feature makes it possible to add your own plugins in form of a xml file.
+The preset feature makes it possible to add your own presets file.
 It is possible to preset an address or a complete address and repository.
 
 **Example:**
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
-  <plugin>
+  <preset>
     <info>
       <name>YourRepoName</name>
       <description>Short description</description>
@@ -20,6 +20,6 @@ It is possible to preset an address or a complete address and repository.
       <value></value>
       <example>/project</example>
     </path>
-  </plugin>
+  </preset>
 </sparkleshare>
 ```
