@@ -1,0 +1,1 @@
+when i restart sparkleshare,adding <path>my path</path> is disapper
