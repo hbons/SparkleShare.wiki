@@ -16,6 +16,10 @@ Tutorial: [[Client-Side-Online-Decryption-of-Text-Files-Using-git-instaweb]]
 
 ## Upgrading from SparkleShare v1.x to v2.x
 
-The encryption mechanism has changed in SparkleShare v2, so if you have created an encrypted repository with the `crypto` extension in v1.x you will no longer be able to sync it in v2.x. 
+The encryption mechanism has changed in SparkleShare v2, so if you have created an encrypted repository with the `crypto` extension in v1.x you will no longer be able to decrypt it in v2.x. 
 
 This means that to convert a v1.x repo you will need to have to have a decrypted version of your repository locally from v1.x and then create a new SparkleShare repo via the v2 interface (there is no longer a requirement for the `crypto` directory name postfix) and move all your decrypted files into the new repo.
+
+See [#1854][1] for more details.
+
+[1]: https://github.com/hbons/SparkleShare/issues/1854
