@@ -13,3 +13,9 @@ Please note that although file contents can't be retrieved on the server, file n
 Also: simultaneous edits are not merged by git since it has no access to the contents of the files. So this means that two edits in different parts of a file will always lead to conflicted versions, even when they could be merged by git (which is what happens when the repo is not encrypted).
 
 Tutorial: [[Client-Side-Online-Decryption-of-Text-Files-Using-git-instaweb]]
+
+## Upgrading from SparkleShare v1.x to v2.x
+
+The encryption mechanism has changed in SparkleShare v2, so if you have created an encrypted repository with the `crypto` extension in v1.x you will no longer be able to sync it in v2.x. 
+
+This means that to convert a v1.x repo you will need to have to have a decrypted version of your repository locally from v1.x and then create a new SparkleShare repo via the v2 interface (there is no longer a requirement for the `crypto` directory name postfix) and move all your decrypted files into the new repo.
