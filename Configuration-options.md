@@ -15,6 +15,7 @@ These may change or may be removed at any time, so be careful if you plan to mak
   </user>
   <folders_path>/Users/hbons/SparkleShare</folders_path> // Optional
   <fetch_avatars>False</fetch_avatars> // Optional
+  <avatars_provider>libravatar</avatars_provider> // optional: gravatar or libravatar
   <notifications>True</notifications> // Optional
   <folder>
     <path>/Users/hbons/Desktop</path> // Optional
