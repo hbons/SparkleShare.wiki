@@ -36,13 +36,13 @@ These may change or may be removed at any time, so be careful if you plan to mak
 
 ### To change a project's path
 
-1. Add the project
-2. Stop SparkleShare
-3. Move the project
+1. Add the project (if not already added)
+2. Quit SparkleShare
+3. Move the project folder to _new_location_ (e.g., with your file manager)
 4. Edit the config `folder` section for the project
-    1. Set `path` to the new parent folder
-    2. Change `name` if you rename the folder as well
-5. Start SparkleShare
+    1. Set `path` to the new _new_location_. This will be the **parent** folder of the project. (Do not include the project's name in the path.)
+    2. Change `name` if you rename the project folder as well
+5. Restart SparkleShare
 
 ### To use your avatar
 
