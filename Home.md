@@ -2,7 +2,7 @@
 
 ## Deployment
 * [[File names and types]]
-* [[Invites]] and [[Plugins]]
+* [[Invites]] and [[Presets]]
 * [[Client Side Encryption]]
 * [[Notification service]]
 * [[Public sharing in private repositories]]
