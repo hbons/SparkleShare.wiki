@@ -9,6 +9,7 @@ It is possible to preset an address or a complete address and repository.
     <info>
       <name>YourRepoName</name>
       <description>Short description</description>
+      <fingerprint>16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48</fingerprint> // Optional. This is a SHA256 representation of the base64 encoded RSA host key fingerprint.
       <icon>image.png</icon>
       <backend>Git</backend>
     </info>
